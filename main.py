@@ -1,6 +1,3 @@
------BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA512
-
 import argparse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -147,13 +144,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
------BEGIN PGP SIGNATURE-----
-
-wrsEARYKAG0FgmsQkNUJEGk+RdxQv29tRRQAAAAAABwAIHNhbHRAbm90YXRp
-b25zLm9wZW5wZ3Bqcy5vcmcqSD2oX5u46zmohXidY/JVKfl4gl57Dge+VAw6
-Mcqc6hYhBKvM1XApJFO5swRoPGk+RdxQv29tAAA8ZAEAkAEZNR4str9aPFnK
-Up/jCEWgR7hUrp3lOgPtpeCqAlQA/jUwkJLPO+thm2wZxpaqoMcP4oaolZBc
-m0AzjMDm1vwN
-=6YL0
------END PGP SIGNATURE-----
